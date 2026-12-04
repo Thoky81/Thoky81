@@ -2,6 +2,8 @@
 
 Custom dashboard cards, an app and themes for [Home Assistant](https://www.home-assistant.io/). All free, MIT licensed, installable from HACS or the Marketplace.
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/T6Y62BTXSZ)
+
 | | |
 |---|---|
 | [<img src="https://raw.githubusercontent.com/Thoky81/ha-danfoss-schedule-card/main/images/social.png" width="400" alt="Danfoss Schedule Card">](https://github.com/Thoky81/ha-danfoss-schedule-card)<br>**[Danfoss Schedule Card](https://github.com/Thoky81/ha-danfoss-schedule-card)**<br>Week schedules for Danfoss Ally radiator valves (ZHA and Zigbee2MQTT), written into the valves. [Live demo](https://thoky81.github.io/ha-danfoss-schedule-card/preview.html) | [<img src="https://raw.githubusercontent.com/Thoky81/ha-file-editor-pro/main/docs/social.png" width="400" alt="HA File Editor Pro">](https://github.com/Thoky81/ha-file-editor-pro)<br>**[HA File Editor Pro](https://github.com/Thoky81/ha-file-editor-pro)**<br>A modern multi-tab editor app for your config, with git, autocomplete and Jinja checks. |
